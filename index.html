@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrevTech Sistemas — Sistemas para RPPS e Institutos de Previdência Municipal</title>
+<meta name="description" content="Sistemas simples para RPPS: simulador de aposentadoria (RPPS, RGPS, Rural, Pensão, Especial, PcD e Incapacidade), gestão de atendimentos, emissão de DIRF, diligências do TCE e controle de protocolos e ofícios. Licença anual por instituto, ativação por código único, no celular e no computador.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://domingos-neto.github.io/prevtech-sistemas/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="PrevTech Sistemas">
+<meta property="og:title" content="PrevTech Sistemas — Sistemas para RPPS e Institutos de Previdência Municipal">
+<meta property="og:description" content="Simulação de aposentadoria, atendimentos, DIRF, diligências do TCE e protocolos e ofícios. Licença anual por instituto, ativação por código único e suporte direto com o desenvolvedor.">
+<meta property="og:url" content="https://domingos-neto.github.io/prevtech-sistemas/">
+<meta property="og:image" content="https://domingos-neto.github.io/prevtech-sistemas/logo.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a3560">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://domingos-neto.github.io/prevtech-sistemas/#organizacao",
+      "name": "PrevTech Sistemas",
+      "url": "https://domingos-neto.github.io/prevtech-sistemas/",
+      "logo": "https://domingos-neto.github.io/prevtech-sistemas/logo.svg",
+      "founder": {
+        "@type": "Person",
+        "name": "Domingos Barroso Neto",
+        "jobTitle": "Coordenador Previdenciário"
+      },
+      "sameAs": ["https://www.instagram.com/prevtech.sistemas/"]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Sistemas PrevTech para RPPS",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "PrevTech Simulador Pro — Simulador de Aposentadoria RPPS, RGPS, Rural, Pensão, Especial, PcD e Incapacidade", "description": "Simulação de aposentadoria e benefícios com relatórios em PDF e Word.", "offers": {"@type": "Offer", "priceCurrency": "BRL", "price": "349.00", "availability": "https://schema.org/InStock", "url": "https://meli.la/23pqNBM"}}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "PrevTech Gestão de Atendimentos para Instituto de Previdência", "description": "Organização dos atendimentos do instituto, com equipe compartilhada.", "offers": {"@type": "Offer", "priceCurrency": "BRL", "price": "199.00", "availability": "https://schema.org/InStock", "url": "https://meli.la/2MfLLBV"}}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "PrevTech Emissão de DIRF para Servidor Aposentado e Pensionista", "description": "Servidor consulta o informe de rendimentos (DIRF) com CPF e data de nascimento.", "offers": {"@type": "Offer", "priceCurrency": "BRL", "price": "249.00", "availability": "https://schema.org/InStock", "url": "https://meli.la/2mb27Ze"}}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "PrevTech Gestão de Diligências do TCE para RPPS", "description": "Controle de diligências do Tribunal de Contas com prazos, alertas, anexos e equipe.", "offers": {"@type": "Offer", "priceCurrency": "BRL", "price": "349.00", "availability": "https://schema.org/InStock", "url": "https://meli.la/2qJ6v13"}}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "PrevTech Controle de Protocolos e Ofícios", "description": "Cadastro de protocolos e ofícios com prazos, alertas, status, anexos e histórico.", "offers": {"@type": "Offer", "priceCurrency": "BRL", "price": "199.00", "availability": "https://schema.org/InStock", "url": "https://www.mercadolivre.com.br/protocolos-e-oficios-controle-de-prazos-licenca-anual/up/MLBU6379663245?pdp_filters=item_id%3AMLB8199003004"}}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#0a3560; --navy-dark:#062544; --orange:#f5821f; --blue-light:#7ec3ee;
+  --ink:#17242f; --muted:#4c5d6b; --bg:#f4f7fa; --card:#ffffff; --line:#dce5ee;
+  --green:#1faa55;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(160deg,var(--navy-dark),var(--navy) 65%,#0d4a7d);color:#fff;padding:34px 0 44px}
+.topbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.topbar img{width:150px;background:#fff;border-radius:14px;padding:6px}
+.topbar nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.topbar nav a{color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+.hero{margin-top:36px;max-width:760px}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin-bottom:16px}
+.hero h1 .prev{color:#fff}.hero h1 .tech{color:var(--orange)}.hero h1 .sistemas{color:var(--blue-light)}
+.hero p{font-size:clamp(18px,3.4vw,21px);color:#dcebf7;margin-bottom:14px}
+.hero .dev{font-size:17px;color:#bcd6ec}
+.botoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid transparent}
+.btn-whats{background:var(--green);color:#fff}
+.btn-insta{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ml{background:var(--orange);color:#fff}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.selos{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.selos span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 15px;font-size:15px}
+section{padding:48px 0 8px}
+section h2{font-size:clamp(25px,4.6vw,34px);color:var(--navy);line-height:1.2;margin-bottom:10px}
+section .intro{color:var(--muted);max-width:780px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 4px 18px rgba(10,53,96,.06);display:flex;flex-direction:column}
+.card .tag{align-self:flex-start;background:#e8f2fb;color:var(--navy);font-weight:700;font-size:14px;border-radius:999px;padding:5px 13px;margin-bottom:14px}
+.card h3{font-size:23px;line-height:1.25;color:var(--navy-dark);margin-bottom:10px}
+.card .dor{color:var(--muted);margin-bottom:14px}
+.card ul{list-style:none;margin-bottom:20px}
+.card li{padding:6px 0 6px 30px;position:relative}
+.card li::before{content:"✓";position:absolute;left:2px;color:var(--orange);font-weight:800}
+.preco{margin-top:auto;border-top:1px solid var(--line);padding-top:18px}
+.preco .valor{font-size:30px;font-weight:800;color:var(--navy)}
+.preco .valor small{font-size:16px;font-weight:600;color:var(--muted)}
+.preco .ml{color:var(--muted);font-size:15px;margin:4px 0 16px}
+.preco .botoes{margin-top:0}
+.preco .btn{font-size:16px;min-height:50px;padding:12px 18px}
+.passos{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.passos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.passo .num{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;align-items:center;justify-content:center;font-size:19px;margin-bottom:12px}
+.passo h3{font-size:19px;color:var(--navy-dark);margin-bottom:6px}
+.passo p{color:var(--muted);font-size:16px}
+.demo{background:linear-gradient(150deg,var(--navy-dark),var(--navy));color:#fff;border-radius:24px;padding:34px 26px;margin:48px 0 8px}
+.demo h2{color:#fff}
+.demo p{color:#dcebf7;max-width:720px;margin-bottom:22px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;color:var(--navy-dark);cursor:pointer;font-size:18px}
+.faq p{color:var(--muted);margin-top:10px}
+footer{background:var(--navy-dark);color:#cfe2f2;margin-top:56px;padding:38px 0}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+footer img{width:130px;background:#fff;border-radius:12px;padding:5px}
+footer a{color:#fff;font-weight:600}
+footer small{display:block;color:#93b4cf;margin-top:6px}
+.flutuante{position:fixed;right:16px;bottom:16px;z-index:10;background:var(--green);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:15px 22px;box-shadow:0 8px 24px rgba(0,0,0,.28);font-size:17px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <img src="logo.svg" alt="PrevTech Sistemas — logo" width="746" height="399">
+      <nav aria-label="Navegação principal">
+        <a href="#sistemas">Sistemas</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#perguntas">Perguntas frequentes</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h1><span class="prev">Prev</span><span class="tech">Tech</span> <span class="sistemas">Sistemas</span> para RPPS e institutos de previdência municipal</h1>
+      <p>Sistemas simples, feitos para a rotina real do instituto: simulação de aposentadoria, atendimentos, DIRF, diligências do TCE e protocolos e ofícios — sem implantação complicada e sem mensalidade de sistema grande.</p>
+      <p class="dev">Licença anual por instituto, ativação por código único e suporte direto com o desenvolvedor, <strong>Domingos Barroso Neto</strong>, Coordenador Previdenciário.</p>
+      <div class="botoes">
+        <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20de%2010%20minutos%20de%20um%20sistema%20PrevTech." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-insta" href="https://www.instagram.com/prevtech.sistemas/" target="_blank" rel="noopener">Ver no Instagram</a>
+      </div>
+      <div class="selos">
+        <span>Funciona no celular e no computador</span>
+        <span>Ativação por código único</span>
+        <span>Licença de 12 meses</span>
+        <span>Suporte direto com o desenvolvedor</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="sistemas">
+  <div class="wrap">
+    <h2>Sistemas para instituto de previdência municipal (RPPS)</h2>
+    <p class="intro">Cada sistema resolve uma dor concreta do dia a dia do RPPS e pode ser contratado separado, com código de licença próprio. Preço no Pix direto e também no Mercado Livre.</p>
+
+    <div class="grid">
+
+      <article class="card" id="simulador-pro">
+        <span class="tag">Simulação de benefícios</span>
+        <h3>Simulador de aposentadoria RPPS, RGPS, Rural, Pensão, Especial, PcD e Incapacidade</h3>
+        <p class="dor">Simular na planilha ou na mão toma tempo e gera dúvida na hora de responder ao servidor. O Simulador Pro calcula na hora e entrega o relatório pronto.</p>
+        <ul>
+          <li>7 módulos: RPPS, RGPS, Rural, Pensão por morte, Aposentadoria Especial, PcD e Incapacidade</li>
+          <li>Regras da EC 103/2019 e transições, com data prevista de cumprimento dos requisitos</li>
+          <li>Relatório completo em PDF e Word editável, pronto para anexar ao processo</li>
+          <li>Funciona no celular e no computador, ativação por código único</li>
+        </ul>
+        <div class="preco">
+          <div class="valor">R$ 349 <small>/ ano no Pix</small></div>
+          <p class="ml">Também no Mercado Livre: R$ 399,90</p>
+          <div class="botoes">
+            <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20PrevTech%20Simulador%20Pro." target="_blank" rel="noopener">Pedir demonstração</a>
+            <a class="btn btn-ml" href="https://meli.la/23pqNBM" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="gestao-de-atendimentos">
+        <span class="tag">Atendimento ao servidor</span>
+        <h3>Gestão de atendimentos para instituto de previdência</h3>
+        <p class="dor">Atendimento anotado em papel ou planilha se perde, e ninguém sabe o que já foi respondido. Aqui a equipe inteira acompanha os atendimentos em um só lugar.</p>
+        <ul>
+          <li>Registro e acompanhamento dos atendimentos do instituto</li>
+          <li>Equipe compartilhada: cada usuário com seu acesso</li>
+          <li>Ativação por código único do instituto, antes do login da equipe</li>
+          <li>Funciona no celular e no computador</li>
+        </ul>
+        <div class="preco">
+          <div class="valor">R$ 199 <small>/ ano no Pix</small></div>
+          <p class="ml">Também no Mercado Livre: R$ 239,90</p>
+          <div class="botoes">
+            <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20PrevTech%20Gest%C3%A3o%20de%20Atendimentos." target="_blank" rel="noopener">Pedir demonstração</a>
+            <a class="btn btn-ml" href="https://meli.la/2MfLLBV" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="emissao-de-dirf">
+        <span class="tag">Informe de rendimentos</span>
+        <h3>Emissão de DIRF: servidor consulta com CPF e data de nascimento</h3>
+        <p class="dor">Todo ano a mesma fila: aposentado e pensionista indo ao instituto só para pegar o informe de rendimentos. Com o portal, o servidor baixa o PDF de casa.</p>
+        <ul>
+          <li>Servidor consulta e baixa a DIRF só com CPF + data de nascimento</li>
+          <li>Código de licença só do instituto — o servidor não precisa de senha</li>
+          <li>Instituto importa os PDFs já gerados e o portal entrega ao beneficiário</li>
+          <li>Portal com o nome do instituto, no celular e no computador</li>
+        </ul>
+        <div class="preco">
+          <div class="valor">R$ 249 <small>/ ano no Pix</small></div>
+          <p class="ml">Também no Mercado Livre: R$ 299,90</p>
+          <div class="botoes">
+            <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20PrevTech%20Emiss%C3%A3o%20de%20DIRF." target="_blank" rel="noopener">Pedir demonstração</a>
+            <a class="btn btn-ml" href="https://meli.la/2mb27Ze" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="diligencias-tce">
+        <span class="tag">Tribunal de Contas</span>
+        <h3>Gestão de diligências do TCE com prazos, alertas e anexos</h3>
+        <p class="dor">Diligência do Tribunal de Contas com data fatal não pode depender da memória de uma pessoa só. O sistema mostra o que vence, o que atrasou e quem está cuidando.</p>
+        <ul>
+          <li>Data fatal em dias úteis, com alerta de prazo crítico e atrasado</li>
+          <li>Anexos, comentários e histórico de cada diligência</li>
+          <li>Equipe do instituto compartilhando as mesmas diligências</li>
+          <li>Dashboard e exportação para planilha (CSV/Excel)</li>
+        </ul>
+        <div class="preco">
+          <div class="valor">R$ 349 <small>/ ano no Pix</small></div>
+          <p class="ml">Também no Mercado Livre: R$ 399,90</p>
+          <div class="botoes">
+            <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20PrevTech%20Gest%C3%A3o%20de%20Dilig%C3%AAncias%20do%20TCE." target="_blank" rel="noopener">Pedir demonstração</a>
+            <a class="btn btn-ml" href="https://meli.la/2qJ6v13" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="protocolos-e-oficios">
+        <span class="tag">Documentos e prazos</span>
+        <h3>Controle de protocolos e ofícios com alerta de vencimento</h3>
+        <p class="dor">Protocolo que para na gaveta e ofício sem resposta viram problema. Aqui cada documento tem número, responsável, prazo e situação acompanhada.</p>
+        <ul>
+          <li>Protocolos e ofícios com número, remetente, assunto, setor e responsável</li>
+          <li>Alerta visual de prazo: vencendo em até 3 dias e atrasado</li>
+          <li>Situação passo a passo: recebido, em análise, respondido e arquivado</li>
+          <li>Anexo de documentos, histórico completo e exportação para planilha</li>
+        </ul>
+        <div class="preco">
+          <div class="valor">R$ 199 <small>/ ano no Pix</small></div>
+          <p class="ml">Também no Mercado Livre: R$ 239,90</p>
+          <div class="botoes">
+            <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20PrevTech%20Controle%20de%20Protocolos%20e%20Of%C3%ADcios." target="_blank" rel="noopener">Pedir demonstração</a>
+            <a class="btn btn-ml" href="https://www.mercadolivre.com.br/protocolos-e-oficios-controle-de-prazos-licenca-anual/up/MLBU6379663245?pdp_filters=item_id%3AMLB8199003004" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <h2>Como funciona a licença PrevTech</h2>
+    <p class="intro">Sem implantação longa e sem mensalidade de sistema grande: você escolhe o sistema, recebe um código único e começa a usar no mesmo dia.</p>
+    <div class="passos">
+      <div class="passo"><span class="num">1</span><h3>Escolha o sistema</h3><p>Cada sistema tem licença própria. Você contrata só o que o instituto precisa.</p></div>
+      <div class="passo"><span class="num">2</span><h3>Pague no Pix ou Mercado Livre</h3><p>Preço direto no Pix ou pelo anúncio no Mercado Livre, como preferir.</p></div>
+      <div class="passo"><span class="num">3</span><h3>Receba o código único</h3><p>O código de ativação do seu instituto é enviado após a confirmação do pagamento.</p></div>
+      <div class="passo"><span class="num">4</span><h3>Ative no celular ou computador</h3><p>É só abrir o link do sistema, informar o código e começar a usar. Pode instalar como aplicativo no celular.</p></div>
+      <div class="passo"><span class="num">5</span><h3>Equipe incluída</h3><p>Nos sistemas compartilhados, o instituto ativa uma vez e a equipe entra com usuário e senha próprios.</p></div>
+      <div class="passo"><span class="num">6</span><h3>Licença de 12 meses</h3><p>Um ano de uso com suporte direto com o desenvolvedor. Renovação simples ao fim do período.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demonstracao">
+  <div class="wrap">
+    <div class="demo">
+      <h2>Demonstração de 10 minutos pelo WhatsApp</h2>
+      <p>Antes de contratar, veja o sistema funcionando: em 10 minutos pelo WhatsApp eu mostro as telas principais, respondo suas dúvidas e você decide sem compromisso.</p>
+      <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20de%2010%20minutos%20de%20um%20sistema%20PrevTech." target="_blank" rel="noopener">Agendar demonstração</a>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas" class="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <p class="intro">As dúvidas mais comuns de quem está conhecendo a PrevTech.</p>
+    <details>
+      <summary>Precisa instalar algum programa?</summary>
+      <p>Não. Os sistemas abrem pelo navegador, no celular ou no computador, e podem ser instalados na tela inicial do celular como aplicativo, sem loja de aplicativos.</p>
+    </details>
+    <details>
+      <summary>Funciona no celular?</summary>
+      <p>Sim. As telas foram feitas para o celular, com letras grandes e botões fáceis de tocar, e também funcionam no computador do instituto.</p>
+    </details>
+    <details>
+      <summary>Quantos usuários podem usar?</summary>
+      <p>Nos sistemas compartilhados (Atendimentos, Diligências do TCE e Protocolos e Ofícios), a equipe inteira do instituto usa com usuário e senha próprios, vendo os mesmos dados. No Simulador Pro, a licença cobre o uso nos aparelhos do contratante. Na DIRF, o código é só do instituto e o servidor consulta com CPF e data de nascimento.</p>
+    </details>
+    <details>
+      <summary>Como recebo o código de ativação?</summary>
+      <p>Após a confirmação do pagamento (Pix direto ou Mercado Livre), você recebe o código único do seu instituto e as instruções de ativação. É só informar o código na tela inicial do sistema.</p>
+    </details>
+    <details>
+      <summary>Como é a renovação?</summary>
+      <p>A licença vale por 12 meses. Perto do vencimento, a renovação é feita com um novo pagamento anual, mantendo o uso sem interrupção.</p>
+    </details>
+    <details>
+      <summary>Quem dá suporte?</summary>
+      <p>O próprio desenvolvedor, Domingos Barroso Neto, Coordenador Previdenciário, pelo WhatsApp. Você fala com quem fez o sistema e conhece a rotina de um RPPS.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.svg" alt="PrevTech Sistemas" width="746" height="399">
+    <div>
+      <p><strong>PrevTech Sistemas</strong> — sistemas para RPPS e institutos de previdência municipal.</p>
+      <p>Desenvolvido por Domingos Barroso Neto, Coordenador Previdenciário.</p>
+      <p><a href="https://www.instagram.com/prevtech.sistemas/" target="_blank" rel="noopener">Instagram @prevtech.sistemas</a> · <a href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20os%20sistemas%20PrevTech." target="_blank" rel="noopener">WhatsApp</a></p>
+      <small>Licença anual por instituto, ativação por código único. Preços no Pix direto; valores no Mercado Livre podem variar conforme o anúncio.</small>
+    </div>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20os%20sistemas%20PrevTech." target="_blank" rel="noopener" aria-label="Chamar a PrevTech no WhatsApp">WhatsApp</a>
+
+</body>
+</html>

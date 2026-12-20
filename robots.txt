@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://domingos-neto.github.io/prevtech-sistemas/sitemap.xml

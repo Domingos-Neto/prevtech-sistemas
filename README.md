@@ -1,8 +1,10 @@
-# PrevTech Sistemas — página de vendas (site para o Google)
+# Sistemas de Domingos Barroso Neto — página de vendas (site para o Google)
 
-Página estática de vendas da PrevTech Sistemas, feita para aparecer nas buscas do Google
-(sistemas para RPPS, simulador de aposentadoria, DIRF, diligências do TCE, protocolos e ofícios)
-e levar o visitante para o WhatsApp (demonstração de 10 minutos) ou para o Mercado Livre.
+Página estática de vendas com os 7 sistemas de Domingos Barroso Neto em três áreas —
+previdência (PrevTech: simulador de aposentadoria, atendimentos, DIRF, diligências do TCE,
+protocolos e ofícios), saúde (Estoque de Farmácia) e agricultura (AgriGov Digital) — feita para
+aparecer nas buscas do Google e levar o visitante para o WhatsApp (demonstração de 10 minutos)
+ou para o Mercado Livre. É o link único para a bio do Instagram @prevtech.sistemas.
 
 ## Arquivos
 
@@ -26,7 +28,7 @@ e levar o visitante para o WhatsApp (demonstração de 10 minutos) ou para o Mer
    - Clicar em **Save**.
 5. Aguardar 1–3 minutos e abrir: https://domingos-neto.github.io/prevtech-sistemas/
    (se der 404 nos primeiros minutos, é a publicação em andamento — esperar e recarregar).
-6. Conferir no celular: hero, os 5 sistemas com preço, botões de WhatsApp e Mercado Livre.
+6. Conferir no celular: hero, os 7 sistemas com preço, botões de WhatsApp e Mercado Livre.
 
 ## Depois de publicar (para o Google encontrar mais rápido)
 
@@ -40,5 +42,8 @@ e levar o visitante para o WhatsApp (demonstração de 10 minutos) ou para o Mer
 - Endereço canônico já configurado na página: https://domingos-neto.github.io/prevtech-sistemas/
   Se o nome do repositório mudar, atualizar `canonical`, Open Graph, JSON-LD, `robots.txt` e `sitemap.xml`.
 - Preços exibidos: Pix direto (Simulador Pro R$ 349, Atendimentos R$ 199, DIRF R$ 249,
-  Diligências do TCE R$ 349, Protocolos e Ofícios R$ 199 — todos por ano) e valores do Mercado Livre.
+  Diligências do TCE R$ 349, Protocolos e Ofícios R$ 199, Estoque de Farmácia R$ 249,
+  AgriGov Digital R$ 349 — todos por ano) e valores do Mercado Livre.
+- AgriGov Digital sem botão de Mercado Livre por enquanto (anúncio pausado aguardando
+  reativação); adicionar o link quando reativar.
 - WhatsApp: https://wa.me/5588988487215 (mensagens pré-preenchidas por sistema).

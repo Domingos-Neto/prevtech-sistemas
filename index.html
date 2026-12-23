@@ -505,7 +505,7 @@ header{background:linear-gradient(160deg,var(--navy-dark),var(--navy) 65%,#0d4a7
 .topbar img{width:150px;background:#fff;border-radius:14px;padding:6px}
 .topbar nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
 .topbar nav a{color:#fff;text-decoration:none;font-weight:600;font-size:16px}
-.hero{margin-top:36px;max-width:760px}
+.hero{margin-top:36px}.hero h1,.hero>p{max-width:760px}
 .hero h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin-bottom:16px}
 .hero h1 .prev{color:#fff}.hero h1 .tech{color:var(--orange)}.hero h1 .sistemas{color:var(--blue-light)}
 .hero p{font-size:clamp(18px,3.4vw,21px);color:#dcebf7;margin-bottom:14px}
@@ -516,13 +516,17 @@ header{background:linear-gradient(160deg,var(--navy-dark),var(--navy) 65%,#0d4a7
 .btn-insta{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
 .btn-ml{background:var(--orange);color:#fff}
 .btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
-.selos{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.selos span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 15px;font-size:15px}
+.destaques{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.destaque{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:18px}
+.destaque h2{font-size:18px;line-height:1.25;color:#fff;margin-bottom:7px}
+.destaque p{font-size:15px;line-height:1.45;color:#cfe2f2;margin:0}
+@media(min-width:1000px){.destaques{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:380px){.destaques{grid-template-columns:1fr}}
 section{padding:48px 0 8px}
 section h2{font-size:clamp(25px,4.6vw,34px);color:var(--navy);line-height:1.2;margin-bottom:10px}
 section .intro{color:var(--muted);max-width:780px;margin-bottom:26px}
 .grid{display:grid;grid-template-columns:1fr;gap:20px}
-@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:920px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 4px 18px rgba(10,53,96,.06);display:flex;flex-direction:column}
 .card .tag{align-self:flex-start;background:#e8f2fb;color:var(--navy);font-weight:700;font-size:14px;border-radius:999px;padding:5px 13px;margin-bottom:14px}
 .card h3{font-size:23px;line-height:1.25;color:var(--navy-dark);margin-bottom:10px}
@@ -559,19 +563,35 @@ footer small{display:block;color:#93b4cf;margin-top:6px}
 .card.agri{border-top:5px solid #007a3d}
 .card.agri li::before{color:#007a3d}
 .card.agri .tag{background:#e6f4ec;color:#004d33}
-@media(max-width:600px){
-  body{font-size:17px}
-  header{padding:24px 0 34px}
-  .topbar img{width:124px}
-  .hero{margin-top:26px}
-  .btn{font-size:16px;min-height:50px;padding:12px 18px}
-  section{padding:36px 0 4px}
-  .card{padding:20px}
-  .card h3{font-size:21px}
-  .preco .valor{font-size:26px}
-  .flutuante{padding:12px 18px;font-size:16px}
+@media(max-width:919px){
+  .topbar{flex-direction:column;align-items:flex-start;gap:16px}
+  .topbar nav{margin-left:0;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .topbar nav::-webkit-scrollbar{display:none}
+  .topbar nav a{white-space:nowrap;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px;font-size:15px}
+  .grid{grid-template-columns:1fr}
+  .card{width:100%}
 }
-.flutuante{position:fixed;right:16px;bottom:16px;z-index:10;background:var(--green);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:15px 22px;box-shadow:0 8px 24px rgba(0,0,0,.28);font-size:17px}
+@media(max-width:600px){
+  body{font-size:17px;padding-bottom:78px}
+  header{padding:22px 0 32px}
+  .topbar img{width:118px}
+  .hero{margin-top:24px}
+  .hero h1{font-size:34px}
+  .hero p{font-size:18px}
+  .botoes{flex-direction:column}
+  .botoes .btn{width:100%;justify-content:center;text-align:center}
+  .btn{font-size:16px;min-height:52px;padding:13px 18px}
+  .destaque{padding:15px}
+  .destaque h2{font-size:16px}
+  .destaque p{font-size:14px}
+  section{padding:36px 0 4px}
+  .card{padding:21px}
+  .card h3{font-size:22px}
+  .preco .valor{font-size:27px}
+  .flutuante{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:11px 17px;font-size:15px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+}
+.flutuante{position:fixed;transition:opacity .2s,transform .2s}.flutuante.oculto{opacity:0;pointer-events:none;transform:translateY(8px)}.flutuante{right:16px;bottom:16px;z-index:10;background:var(--green);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:15px 22px;box-shadow:0 8px 24px rgba(0,0,0,.28);font-size:17px}
 </style>
 </head>
 <body>
@@ -590,19 +610,18 @@ footer small{display:block;color:#93b4cf;margin-top:6px}
       </nav>
     </div>
     <div class="hero">
-      <h1>Sistemas de <span class="sistemas">Domingos Barroso Neto</span> para a gestão pública municipal</h1>
-      <p>7 sistemas simples, feitos para a rotina real do serviço público municipal em três áreas: <strong>previdência</strong> (PrevTech), <strong>saúde</strong> (Estoque de Farmácia) e <strong>agricultura</strong> (AgriGov Digital) — sem implantação complicada e sem mensalidade de sistema grande.</p>
-      <p class="dev">Licença anual, ativação por código único e suporte direto com o desenvolvedor, <strong>Domingos Barroso Neto</strong>, Coordenador Previdenciário.</p>
+      <h1>Sistemas para a <span class="sistemas">gestão pública municipal</span></h1>
+      <p>7 sistemas simples, feitos para a rotina real do serviço público municipal.</p>
       <div class="botoes">
         <a class="btn btn-whats" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20de%2010%20minutos%20de%20um%20dos%20sistemas." target="_blank" rel="noopener">Chamar no WhatsApp</a>
         <a class="btn btn-insta" href="https://www.instagram.com/prevtech.sistemas/" target="_blank" rel="noopener">Ver no Instagram</a>
         <a class="btn btn-insta" href="mailto:prevtech.sistemas@gmail.com?subject=Contato%20Sistemas%20Domingos%20Barroso%20Neto">Enviar e-mail</a>
       </div>
-      <div class="selos">
-        <span>Funciona no celular e no computador</span>
-        <span>Ativação por código único</span>
-        <span>Licença de 12 meses</span>
-        <span>Suporte direto com o desenvolvedor</span>
+      <div class="destaques" aria-label="Como os sistemas funcionam">
+        <div class="destaque"><h2>Três áreas atendidas</h2><p><strong>Previdência</strong> (PrevTech), <strong>saúde</strong> (Estoque de Farmácia) e <strong>agricultura</strong> (AgriGov Digital).</p></div>
+        <div class="destaque"><h2>Licença anual por código único</h2><p>Ativação simples, com licença de 12 meses para cada sistema contratado.</p></div>
+        <div class="destaque"><h2>Sem implantação complicada</h2><p>Sem mensalidade de sistema grande. Funciona no celular e no computador.</p></div>
+        <div class="destaque"><h2>Suporte direto</h2><p>Atendimento direto com o desenvolvedor, de quem conhece a rotina municipal.</p></div>
       </div>
     </div>
   </div>
@@ -828,7 +847,7 @@ footer small{display:block;color:#93b4cf;margin-top:6px}
     </details>
     <details>
       <summary>Quem dá suporte?</summary>
-      <p>O próprio desenvolvedor, Domingos Barroso Neto, Coordenador Previdenciário, pelo WhatsApp. Você fala com quem fez o sistema e conhece a rotina da gestão pública municipal.</p>
+      <p>O próprio desenvolvedor, pelo WhatsApp. Você fala com quem fez o sistema e conhece a rotina da gestão pública municipal.</p>
     </details>
   </div>
 </section>
@@ -838,8 +857,8 @@ footer small{display:block;color:#93b4cf;margin-top:6px}
   <div class="wrap">
     <img src="logo.svg" alt="PrevTech Sistemas" width="746" height="399">
     <div>
-      <p><strong>Sistemas de Domingos Barroso Neto</strong> — previdência (PrevTech), saúde (Estoque de Farmácia) e agricultura (AgriGov Digital) para a gestão pública municipal.</p>
-      <p>Desenvolvido por Domingos Barroso Neto, Coordenador Previdenciário.</p>
+      <p><strong>Sistemas para a gestão pública municipal</strong> — previdência (PrevTech), saúde (Estoque de Farmácia) e agricultura (AgriGov Digital).</p>
+      <p>Desenvolvedor: Domingos Barroso Neto — Coordenador Previdenciário</p>
       <p><a href="https://www.instagram.com/prevtech.sistemas/" target="_blank" rel="noopener">Instagram @prevtech.sistemas</a> · <a href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20os%20sistemas%20de%20Domingos%20Barroso%20Neto." target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:prevtech.sistemas@gmail.com?subject=Contato%20Sistemas%20Domingos%20Barroso%20Neto">prevtech.sistemas@gmail.com</a></p>
       <small>Licença anual por instituto, unidade ou secretaria, ativação por código único. Preços no Pix direto; valores no Mercado Livre podem variar conforme o anúncio.</small>
     </div>
@@ -848,5 +867,15 @@ footer small{display:block;color:#93b4cf;margin-top:6px}
 
 <a class="flutuante" href="https://wa.me/5588988487215?text=Ol%C3%A1%2C%20quero%20conhecer%20os%20sistemas%20de%20Domingos%20Barroso%20Neto." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">WhatsApp</a>
 
+<script>
+(function(){
+  var flutuante=document.querySelector('.flutuante');
+  var botoes=document.querySelector('.hero .botoes');
+  if(!flutuante||!botoes||!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(entradas){
+    flutuante.classList.toggle('oculto',entradas[0].isIntersecting);
+  },{threshold:.15}).observe(botoes);
+})();
+</script>
 </body>
 </html>

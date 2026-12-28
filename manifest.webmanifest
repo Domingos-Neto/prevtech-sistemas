@@ -1,0 +1,25 @@
+{
+  "name": "PrevTech Sistemas",
+  "short_name": "PrevTech",
+  "description": "Sistemas para previdência municipal (PrevTech), saúde e agricultura municipal. Licença anual, ativação por código único.",
+  "lang": "pt-BR",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a3560",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "746x399",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

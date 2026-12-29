@@ -1,7 +1,7 @@
 # Sistemas de Domingos Barroso Neto — página de vendas (site para o Google)
 
 Página estática de vendas com os 7 sistemas de Domingos Barroso Neto em três áreas —
-previdência (PrevTech: simulador de aposentadoria, atendimentos, DIRF, diligências do TCE,
+previdência (PrevTech: simulador de aposentadoria, atendimentos, portal do informe de rendimentos — antigo Emissão de DIRF —, diligências do TCE,
 protocolos e ofícios), saúde (Estoque de Farmácia) e agricultura (AgriGov Digital) — feita para
 aparecer nas buscas do Google e levar o visitante para o WhatsApp (demonstração de 10 minutos)
 ou para o Mercado Livre. É o link único para a bio do Instagram @prevtech.sistemas.
@@ -41,7 +41,7 @@ ou para o Mercado Livre. É o link único para a bio do Instagram @prevtech.sist
 
 - Endereço canônico já configurado na página: https://domingos-neto.github.io/prevtech-sistemas/
   Se o nome do repositório mudar, atualizar `canonical`, Open Graph, JSON-LD, `robots.txt` e `sitemap.xml`.
-- Preços exibidos: Pix direto (Simulador Pro R$ 349, Atendimentos R$ 199, DIRF R$ 249,
+- Preços exibidos: Pix direto (Simulador Pro R$ 349, Atendimentos R$ 199, Portal do Informe de Rendimentos R$ 249,
   Diligências do TCE R$ 349, Protocolos e Ofícios R$ 199, Estoque de Farmácia R$ 249,
   AgriGov Digital R$ 349 — todos por ano) e valores do Mercado Livre.
 - AgriGov Digital sem botão de Mercado Livre por enquanto (anúncio pausado aguardando
